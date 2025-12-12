@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geological Wonders - Light Blue Theme</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+   <!-- Starry Night Sky Background -->
+<div class="night-sky">
+    <!-- Stars Container -->
+    <div class="stars-container"></div>
+    
+    <!-- Shooting Stars Container -->
+    <div class="shooting-stars"></div>
+    
+    <!-- Moon -->
+    <div class="moon"></div>
+    
+    <!-- Small Clouds -->
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+</div>
+
+    
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-mountain"></i>
+                    <span>Geological Wonders</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li class="dropdown">
+                            <a href="#account" id="account-link" class="dropdown-toggle">
+                                <i class="fas fa-user-circle"></i> Account
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#login" id="login-link">Login</a></li>
+                                <li><a href="#signup" id="signup-link">Sign Up</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a href="#profile">My Profile</a></li>
+                                <li><a href="#settings">Settings</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="hero-title">Discover Earth's Geological Marvels</h1>
+            <p class="hero-subtitle">Explore the fascinating structures and formations that shape our planet, from towering mountains to deep ocean trenches.</p>
+            
+            <!-- 6 Image Slider -->
+            <div class="slider-container">
+                <div class="slider" id="main-slider">
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Mountain Range">
+                        <div class="slide-caption">
+                            <h3>Himalayan Mountain Range</h3>
+                            <p>The world's highest mountain range, formed by the collision of the Indian and Eurasian tectonic plates.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Grand Canyon">
+                        <div class="slide-caption">
+                            <h3>Grand Canyon, USA</h3>
+                            <p>A stunning example of erosion, revealing nearly two billion years of Earth's geological history.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Volcano">
+                        <div class="slide-caption">
+                            <h3>Active Volcano</h3>
+                            <p>Volcanoes are openings in Earth's crust that allow molten rock, ash, and gases to escape.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.fineartamerica.com/images-medium-large-5/limestone-cave-in-qingyuan-leung-vai-chi-rosanna.jpg" alt="Cave Formation">
+                        <div class="slide-caption">
+                            <h3>Limestone Caves</h3>
+                            <p>Formed by the dissolution of soluble rocks like limestone, creating spectacular underground landscapes.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Fossils">
+                        <div class="slide-caption">
+                            <h3>Fossil Beds</h3>
+                            <p>Preserved remains of ancient life forms provide clues about Earth's biological and geological history.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1527482797697-8795b05a13fe?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Crystal Formation">
+                        <div class="slide-caption">
+                            <h3>Mineral Crystals</h3>
+                            <p>Natural crystal formations that grow in specific geological environments with the right conditions.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-nav prev" onclick="prevSlide()">&#10094;</button>
+                <button class="slider-nav next" onclick="nextSlide()">&#10095;</button>
+            </div>
+            
+            <!-- Home Content -->
+            <div class="home-content">
+                <div class="blog-section">
+                    <h2>Geology Blog</h2>
+                    <div class="blog-post">
+                        <h3>The Amazon Rainforest - Earth's Lungs</h3>
+                        <p>The Amazon jungle, a sprawling expanse of vibrant greenery, is the world's largest tropical rainforest, covering approximately 5.5 million square kilometers across South America. Renowned as the "Lungs of the Earth," it plays a pivotal role in global climate regulation by absorbing vast amounts of carbon dioxide and generating over 20% of the planet's oxygen.</p>
+                        <p>This incredible ecosystem is a biodiversity hotspot, hosting an estimated 390 billion trees from 16,000 species, alongside countless wildlife including jaguars, sloths, and pink river dolphins.</p>
+                    </div>
+                    <div class="blog-post">
+                        <h3>Plate Tectonics: The Engine of Earth's Geology</h3>
+                        <p>The theory of plate tectonics explains how Earth's outer shell is divided into several plates that glide over the mantle. These interactions create mountains, volcanoes, and earthquakes, constantly reshaping our planet's surface.</p>
+                    </div>
+                </div>
+                
+                <!-- Analog Clock -->
+                <div class="clock-container">
+                    <h2 class="clock-title">Current Time</h2>
+                    <div class="clock">
+                        <div class="clock-face">
+                            <div class="hand hour-hand" id="hour-hand"></div>
+                            <div class="hand minute-hand" id="minute-hand"></div>
+                            <div class="hand second-hand" id="second-hand"></div>
+                        </div>
+                    </div>
+                    <div id="digital-clock" style="margin-top: 1rem; font-size: 1.2rem; font-weight: 600; color: var(--primary);"></div>
+                </div>
+            </div>
+            
+            <!-- Tabs Section -->
+            <div class="tabs-section">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="tab1">Rock Formations</button>
+                    <button class="tab-btn" data-tab="tab2">Earth's Layers</button>
+                    <button class="tab-btn" data-tab="tab3">Plate Tectonics</button>
+                    <button class="tab-btn" data-tab="tab4">Mineral Resources</button>
+                </div>
+                
+                <div class="tab-content active" id="tab1">
+                    <h3>Types of Rock Formations</h3>
+                    <p>There are three main types of rocks: igneous, sedimentary, and metamorphic. Each forms through different geological processes and provides unique insights into Earth's history.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li><strong>Igneous rocks</strong> form from cooled magma or lava</li>
+                        <li><strong>Sedimentary rocks</strong> form from accumulated sediments</li>
+                        <li><strong>Metamorphic rocks</strong> form from existing rocks changed by heat and pressure</li>
+                    </ul>
+                </div>
+                
+                <div class="tab-content" id="tab2">
+                    <h3>Structure of Earth</h3>
+                    <p>Earth is composed of several layers: the inner core, outer core, mantle, and crust. Each layer has distinct properties and plays a crucial role in geological processes.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li><strong>Crust:</strong> The thin, solid outermost layer (5-70 km thick)</li>
+                        <li><strong>Mantle:</strong> The thick layer of hot, solid rock (2,900 km thick)</li>
+                        <li><strong>Outer Core:</strong> Liquid iron and nickel (2,200 km thick)</li>
+                        <li><strong>Inner Core:</strong> Solid iron and nickel (1,250 km radius)</li>
+                    </ul>
+                </div>
+                
+                <!-- নতুন ২টি ট্যাব যোগ করুন: -->
+                <div class="tab-content" id="tab3">
+                    <h3>Plate Tectonics Theory</h3>
+                    <p>Plate tectonics is the scientific theory that Earth's lithosphere is divided into several large plates that move and interact with each other, causing earthquakes, volcanoes, and mountain formation.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li><strong>Convergent Boundaries:</strong> Where plates collide, forming mountains and volcanoes</li>
+                        <li><strong>Divergent Boundaries:</strong> Where plates move apart, creating rift valleys and new crust</li>
+                        <li><strong>Transform Boundaries:</strong> Where plates slide past each other, causing earthquakes</li>
+                    </ul>
+                    <p style="margin-top: 1rem;">The movement of these plates averages 1-10 cm per year, about the same speed as fingernails grow.</p>
+                </div>
+                
+                <div class="tab-content" id="tab4">
+                    <h3>Mineral Resources & Mining</h3>
+                    <p>Minerals are naturally occurring substances with definite chemical compositions. They are essential for modern society and are obtained through mining processes.</p>
+                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                        <li><strong>Metallic Minerals:</strong> Iron, copper, gold, silver (used in construction and electronics)</li>
+                        <li><strong>Non-metallic Minerals:</strong> Limestone, gypsum, mica (used in construction and manufacturing)</li>
+                        <li><strong>Energy Minerals:</strong> Coal, petroleum, natural gas (used for power generation)</li>
+                    </ul>
+                    <p style="margin-top: 1rem;">Sustainable mining practices are crucial to minimize environmental impact while meeting resource demands.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Geological Tools & Features</h2>
+            
+            <!-- Project 1: Timer -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3><i class="fas fa-hourglass-half"></i> Geological Timer</h3>
+                    <p>30-minute countdown for field research</p>
+                </div>
+                <div class="project-content">
+                    <div class="timer-container">
+                        <div class="timer-display" id="timer">30:00</div>
+                        <div class="timer-controls">
+                            <button class="timer-btn timer-start" id="start-timer">Start</button>
+                            <button class="timer-btn timer-pause" id="pause-timer">Pause</button>
+                            <button class="timer-btn timer-reset" id="reset-timer">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2: 3 Image Slider with Description -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3><i class="fas fa-images"></i> Geological Formations</h3>
+                    <p>Explore Earth's diverse geological structures</p>
+                </div>
+                <div class="project-content">
+                    <div class="small-slider-container">
+                        <div class="small-slider" id="small-slider">
+                            <div class="small-slide">
+                                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Mountain Formation">
+                                <div class="slide-description">
+                                    <h4>Fold Mountains</h4>
+                                    <p>Formed by the compression of tectonic plates, creating large-scale folds in the Earth's crust. The Himalayas and Alps are prime examples.</p>
+                                </div>
+                            </div>
+                            <div class="small-slide">
+                                <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Desert Rock">
+                                <div class="slide-description">
+                                    <h4>Desert Arches</h4>
+                                    <p>Natural arches form in arid environments through wind and water erosion of sandstone. These structures can span hundreds of feet.</p>
+                                </div>
+                            </div>
+                            <div class="small-slide">
+                                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Volcano">
+                                <div class="slide-description">
+                                    <h4>Stratovolcanoes</h4>
+                                    <p>Composite volcanoes built up by many layers of hardened lava, tephra, pumice, and ash. Known for their explosive eruptions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="slider-nav prev" onclick="prevSmallSlide()">&#10094;</button>
+                        <button class="slider-nav next" onclick="nextSmallSlide()">&#10095;</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3: City List -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3><i class="fas fa-city"></i> Geological Research Cities</h3>
+                    <p>Major cities for geological studies</p>
+                </div>
+                <div class="project-content">
+                    <div class="city-list-container">
+                        <p>Select cities with significant geological research institutions:</p>
+                        <div class="city-list" id="city-list">
+                            <!-- Cities will be added by JavaScript -->
+                        </div>
+                        <div class="city-controls">
+                            <button class="btn" id="select-all">Select All</button>
+                            <button class="btn btn-secondary" id="deselect-all">Deselect All</button>
+                            <button class="btn btn-accent" id="cancel-selection">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 4: Character Counter -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3><i class="fas fa-font"></i> Geological Notes</h3>
+                    <p>Take notes with character counter</p>
+                </div>
+                <div class="project-content">
+                    <div class="counter-container">
+                        <textarea id="notes-input" rows="5" placeholder="Enter your geological observations here..."></textarea>
+                        <div class="counter-display">
+                            <span>Character Count: <span id="char-count">0</span></span>
+                            <span>Word Count: <span id="word-count">0</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact/Form Section -->
+    <section id="contact" class="form-section">
+        <div class="container">
+            <h2 class="section-title">Geological Research Form</h2>
+            <div class="form-container">
+                <form id="geology-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="profession">Profession</label>
+                        <select id="profession" required>
+                            <option value="">Select your profession</option>
+                            <option value="geologist">Geologist</option>
+                            <option value="researcher">Researcher</option>
+                            <option value="student">Student</option>
+                            <option value="teacher">Teacher</option>
+                            <option value="enthusiast">Enthusiast</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="city">Research City</label>
+                        <select id="city" required>
+                            <option value="">Select your city</option>
+                            <!-- Cities will be added by JavaScript -->
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Auto-detected Location</label>
+                        <input type="text" id="location" placeholder="Click to detect your location" readonly>
+                        <button type="button" class="btn" id="detect-location" style="margin-top: 10px;">
+                            <i class="fas fa-map-marker-alt"></i> Detect My Location
+                        </button>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="research-interests">Research Interests</label>
+                        <textarea id="research-interests" rows="4" placeholder="Describe your geological research interests"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
+                        <i class="fas fa-paper-plane"></i> Submit Research Form
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+    <div class="footer-section">
+        <h3>Geological Wonders</h3>
+        <p>Exploring Earth's fascinating geological structures and formations through research and education.</p>
+    </div>
+    
+    <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#blog"><i class="fas fa-blog"></i> Blog</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </div>
+    
+    <div class="footer-section">
+        <h3>Contact Info</h3>
+        <ul>
+            <li><a href="mailto:mdtafim77889@gmail.com"><i class="fas fa-envelope"></i> mdtafim77889@gmail.com</a></li>
+            <li><a href="tel:+8801758820202"><i class="fas fa-phone"></i> +880 1758820202</a></li>
+        </ul>
+    </div>
+</div>
+            <p>&copy; 2025 Geological Wonders. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Popups -->
+    <!-- Success Popup -->
+    <div class="popup-overlay" id="success-popup">
+        <div class="popup success">
+            <div class="popup-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Success!</h2>
+            <p>Your action was completed successfully.</p>
+            <button class="popup-btn" id="close-success">OK</button>
+        </div>
+    </div>
+    
+    <!-- Error Popup -->
+    <div class="popup-overlay" id="error-popup">
+        <div class="popup error">
+            <div class="popup-icon">
+                <i class="fas fa-exclamation-circle"></i>
+            </div>
+            <h2>Error!</h2>
+            <p>There was an error processing your request.</p>
+            <button class="popup-btn" id="close-error">Try Again</button>
+        </div>
+    </div>
+    
+    <!-- Login Popup -->
+    <div class="popup-overlay" id="login-popup">
+        <div class="popup">
+            <div class="popup-icon">
+                <i class="fas fa-sign-in-alt"></i>
+            </div>
+            <h2>Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Email or Username" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="popup-btn" style="width: 100%;">Login</button>
+            </form>
+            <button class="popup-btn" id="close-login" style="background: #777; margin-top: 10px;">Cancel</button>
+        </div>
+    </div>
+    
+    <!-- Signup Popup -->
+    <div class="popup-overlay" id="signup-popup">
+        <div class="popup">
+            <div class="popup-icon">
+                <i class="fas fa-user-plus"></i>
+            </div>
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+                <button type="submit" class="popup-btn" style="width: 100%;">Sign Up</button>
+            </form>
+            <button class="popup-btn" id="close-signup" style="background: #777; margin-top: 10px;">Cancel</button>
+        </div>
+    </div>
+    
+    <!-- Blog Popup (appears after 5 seconds on blog page) -->
+    <div class="popup-overlay" id="blog-popup">
+        <div class="popup">
+            <div class="popup-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h2>Important Notice!</h2>
+            <p>This blog contains advanced geological terminology. Are you sure you want to continue?</p>
+            <button class="popup-btn" id="blog-continue">Continue to Blog</button>
+            <button class="popup-btn" id="close-blog" style="background: #777; margin-top: 10px;">Go Back</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
